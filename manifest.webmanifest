@@ -1,5 +1,5 @@
 {
   "name":"Tempo · Workout Tracker","short_name":"Tempo","description":"Log workouts, build routines and track progress.",
-  "id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#f8f8f6","theme_color":"#ffffff",
+  "id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f2ea","theme_color":"#f4f2ea",
   "icons":[{"src":"./icon-192.png","type":"image/png","sizes":"192x192"},{"src":"./icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}]
 }
