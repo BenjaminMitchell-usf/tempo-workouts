@@ -1,6 +1,6 @@
 
-const version="tempo-core-0f985fa5371db3", demos='tempo-demos-v1', root=self.registration.scope
-self.addEventListener("install",e=>e.waitUntil(caches.open(version).then(c=>c.addAll(["./","index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","mark.svg","training.webp","covers.webp","assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","assets/index-CUQRGP13.css","assets/index-Dq-93e_I.js","assets/manrope-latin-wght-normal-DJf-PKTH.woff2"]))))
+const version="tempo-core-e0d6b77effd9b8", demos='tempo-demos-v1', root=self.registration.scope
+self.addEventListener("install",e=>e.waitUntil(caches.open(version).then(c=>c.addAll(["./","index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","mark.svg","training.webp","covers.webp","assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","assets/index-C41EtBXm.js","assets/index-Dn7NddTN.css","assets/manrope-latin-wght-normal-DJf-PKTH.woff2"]))))
 self.addEventListener("activate",e=>e.waitUntil((async()=>{
   for(const k of await caches.keys()) if(k.startsWith('tempo-core-')&&k!==version) await caches.delete(k)
   await self.clients.claim()
